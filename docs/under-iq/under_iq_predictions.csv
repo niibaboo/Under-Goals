@@ -1,48 +1,68 @@
 Date,League,HomeTeam,AwayTeam,ExpTotal,HomeExpGoals,HomeUnder15,HomeUnder25,AwayExpGoals,AwayUnder15,AwayUnder25
-2026-11-30T19:45:00.000Z,Serie A,Cagliari,Milan,3.76,0.91,77,94,2.85,22,46
-2026-11-30T17:30:00.000Z,Serie A,Lecce,Atalanta,4.23,1.62,52,78,2.61,27,52
-2026-12-04T19:30:00.000Z,Serie B,Pisa,Sampdoria,2.46,0.99,74,92,1.47,57,82
+2026-12-04T19:00:00.000Z,Ligue 2,Montpellier,Nantes,2.16,1.27,64,86,0.89,78,94
 2026-12-04T19:00:00.000Z,Ligue 2,US Boulogne Côte-d'Opale,Pau FC,2.67,1.28,63,86,1.39,60,84
 2026-12-04T19:00:00.000Z,Ligue 2,Grenoble Foot 38,Guingamp,2.71,1.19,67,88,1.52,55,80
 2026-12-04T19:00:00.000Z,Ligue 2,Annecy FC,Stade Lavallois,2.98,1.46,57,82,1.52,55,80
 2026-12-04T19:00:00.000Z,Ligue 2,Dijon,Sochaux,3.51,2.28,34,60,1.23,65,87
-2026-12-04T19:45:00.000Z,Serie A,Bologna,Roma,3.83,1.35,61,85,2.48,29,55
+2026-12-04T19:45:00.000Z,Serie A,Bologna,Roma,3.86,1.36,61,84,2.5,29,54
 2026-12-04T19:00:00.000Z,Ligue 2,Clermont Foot,Metz,4.39,1.98,41,68,2.41,31,57
 2026-12-05T19:45:00.000Z,Ligue 2,Saint-Étienne,Nancy,2.09,0.88,78,94,1.21,66,88
-2026-12-05T13:00:00.000Z,Ligue 2,Montpellier,Nantes,2.16,1.27,64,86,0.89,78,94
-2026-12-05T14:00:00.000Z,Serie B,Modena,Arezzo,2.26,1.89,44,71,0.37,95,99
-2026-12-05T14:00:00.000Z,Serie B,Cesena,Carrarese,2.43,1.44,58,82,0.99,74,92
-2026-12-05T14:00:00.000Z,Serie B,Mantova,Ascoli,2.66,1.17,67,89,1.49,56,81
-2026-12-05T19:45:00.000Z,Serie A,Napoli,Lecce,2.67,1.73,48,75,0.94,76,93
-2026-12-05T16:15:00.000Z,Serie B,Padova,L.R. Vicenza,2.7,1.53,55,80,1.17,67,89
-2026-12-05T18:30:00.000Z,Serie B,Juve Stabia,Benevento,2.74,1.05,72,91,1.69,50,76
+2026-12-05T19:45:00.000Z,Serie A,Napoli,Lecce,2.69,1.74,48,75,0.95,75,93
 2026-12-05T13:00:00.000Z,Ligue 2,USL Dunkerque,Red Star FC,3.04,1.67,50,77,1.37,60,84
-2026-12-05T14:00:00.000Z,Serie A,Monza,Como,3.1,0.86,79,94,2.24,34,61
-2026-12-05T17:00:00.000Z,Serie A,Frosinone,Inter,4.66,2.08,38,66,2.58,27,52
-2026-12-06T18:30:00.000Z,Serie B,Virtus Entella,Empoli,2.21,1.05,72,91,1.16,68,89
+2026-12-05T14:00:00.000Z,Serie A,Monza,Como,3.11,0.87,78,94,2.24,34,61
+2026-12-05T17:00:00.000Z,Serie A,Frosinone,Inter,4.68,2.1,38,65,2.58,27,52
 2026-12-06T13:00:00.000Z,Stoiximan Super League,PS Kalamata,APO Levadiakos,2.33,1.12,69,90,1.21,66,88
-2026-12-06T14:00:00.000Z,Serie B,Avellino,Südtirol,2.36,1.68,50,76,0.68,85,97
-2026-12-06T11:30:00.000Z,Serie A,Genoa,Torino,2.48,1.27,64,86,1.21,66,88
-2026-12-06T17:00:00.000Z,Serie A,Juventus,Udinese,2.59,1.68,50,76,0.91,77,94
+2026-12-06T11:30:00.000Z,Serie A,Genoa,Torino,2.49,1.27,64,86,1.22,66,88
+2026-12-06T17:00:00.000Z,Serie A,Juventus,Udinese,2.58,1.67,50,77,0.91,77,94
 2026-12-06T17:30:00.000Z,Stoiximan Super League,PAOK,NPS Volos,2.69,1.9,43,70,0.79,81,95
 2026-12-06T15:30:00.000Z,Stoiximan Super League,Panathinaikos,Aris Thessaloniki,2.78,1.94,42,69,0.84,79,95
-2026-12-06T14:00:00.000Z,Serie B,Cremonese,Catanzaro,2.8,1.79,47,73,1.01,73,92
 2026-12-06T14:00:00.000Z,Stoiximan Super League,Asteras Aktor,AE Kifisia,2.98,1.21,66,88,1.77,47,74
-2026-12-06T16:15:00.000Z,Serie B,Hellas Verona,Palermo,2.99,1.26,64,87,1.73,48,75
 2026-12-06T16:00:00.000Z,Stoiximan Super League,OFI Crete,Iraklis 1908,3.15,1.48,56,81,1.67,50,77
-2026-12-06T19:45:00.000Z,Serie A,Milan,Parma,3.86,2.85,22,46,1.01,73,92
-2026-12-06T14:00:00.000Z,Serie A,Lazio,Atalanta,4.73,3.3,16,36,1.43,58,83
-2026-12-07T17:30:00.000Z,Serie A,Venezia,Sassuolo,2.21,1.27,64,86,0.94,76,93
+2026-12-06T19:45:00.000Z,Serie A,Milan,Parma,3.81,2.87,22,45,0.94,76,93
+2026-12-06T14:00:00.000Z,Serie A,Lazio,Atalanta,4.66,3.31,16,36,1.35,61,85
+2026-12-07T17:30:00.000Z,Serie A,Venezia,Sassuolo,2.2,1.26,64,87,0.94,76,93
 2026-12-07T17:00:00.000Z,Stoiximan Super League,Panetolikos,Atromitos Athens,2.24,0.6,88,98,1.64,51,77
-2026-12-07T18:45:00.000Z,Ligue 2,Rodez AF,Stade de Reims,2.84,1.17,67,89,1.67,50,77
-2026-12-07T19:45:00.000Z,Serie A,Fiorentina,Cagliari,3.07,1.86,45,71,1.21,66,88
+2026-12-07T19:45:00.000Z,Ligue 2,Rodez AF,Stade de Reims,2.84,1.17,67,89,1.67,50,77
+2026-12-07T19:45:00.000Z,Serie A,Fiorentina,Cagliari,2.95,1.86,45,71,1.09,70,90
 2026-12-08T18:30:00.000Z,Serie B,Sampdoria,Modena,2.23,0.74,83,96,1.49,56,81
 2026-12-08T14:00:00.000Z,Serie B,Carrarese,Pisa,2.34,1.26,64,87,1.08,71,90
 2026-12-08T14:00:00.000Z,Serie B,L.R. Vicenza,Mantova,2.52,0.99,74,92,1.53,55,80
 2026-12-08T11:30:00.000Z,Serie B,Benevento,Padova,2.72,1.46,57,82,1.26,64,87
 2026-12-08T16:15:00.000Z,Serie B,Ascoli,Juve Stabia,3.01,2.03,40,67,0.98,74,92
-2026-12-09T18:00:00.000Z,Serie B,Hellas Verona,Avellino,1.97,0.81,81,95,1.16,68,89
+2026-12-09T18:00:00.000Z,Serie B,Hellas Verona,Avellino,2.06,0.9,77,94,1.16,68,89
 2026-12-09T19:00:00.000Z,Serie B,Arezzo,Cesena,2.26,0.58,88,98,1.68,50,76
-2026-12-09T19:00:00.000Z,Serie B,Catanzaro,Virtus Entella,2.47,1.58,53,79,0.89,78,94
+2026-12-09T19:00:00.000Z,Serie B,Catanzaro,Virtus Entella,2.42,1.58,53,79,0.84,79,95
 2026-12-09T19:00:00.000Z,Serie B,Empoli,Südtirol,2.82,1.32,62,85,1.5,56,81
 2026-12-09T19:00:00.000Z,Serie B,Palermo,Cremonese,2.89,1.42,58,83,1.47,57,82
+2026-12-11T19:00:00.000Z,Ligue 2,Nantes,Annecy FC,2.56,1.52,55,80,1.04,72,91
+2026-12-11T19:00:00.000Z,Ligue 2,Stade Lavallois,USL Dunkerque,2.63,1.17,67,89,1.46,57,82
+2026-12-11T19:00:00.000Z,Ligue 2,US Boulogne Côte-d'Opale,Rodez AF,2.63,1.56,54,79,1.07,71,91
+2026-12-11T19:00:00.000Z,Ligue 2,Nancy,Clermont Foot,3.35,2.41,31,57,0.94,76,93
+2026-12-11T19:00:00.000Z,Ligue 2,Guingamp,Dijon,3.37,1.34,61,85,2.03,40,67
+2026-12-11T19:45:00.000Z,Serie A,Udinese,Frosinone,3.79,1.1,70,90,2.69,25,50
+2026-12-12T17:30:00.000Z,Stoiximan Super League,APO Levadiakos,Asteras Aktor,1.62,0.94,76,93,0.68,85,97
+2026-12-12T14:00:00.000Z,Serie A,Cagliari,Venezia,1.73,0.76,82,96,0.97,75,93
+2026-12-12T14:00:00.000Z,Serie B,Juve Stabia,Padova,2.33,0.98,74,92,1.35,61,85
+2026-12-12T13:00:00.000Z,Ligue 2,Pau FC,Saint-Étienne,2.42,1.14,68,89,1.28,63,86
+2026-12-12T19:45:00.000Z,Serie A,Como,Bologna,2.45,1.52,55,80,0.93,76,93
+2026-12-12T14:00:00.000Z,Serie B,Mantova,Benevento,2.5,1.26,64,87,1.24,65,87
+2026-12-12T18:30:00.000Z,Serie B,Sampdoria,L.R. Vicenza,2.78,1.79,47,73,0.99,74,92
+2026-12-12T15:00:00.000Z,Stoiximan Super League,PS Kalamata,Panetolikos,2.91,2.23,35,61,0.68,85,97
+2026-12-12T13:00:00.000Z,Ligue 2,Red Star FC,Grenoble Foot 38,2.96,1.77,47,74,1.19,67,88
+2026-12-12T14:00:00.000Z,Serie B,Pisa,Ascoli,3.06,1.17,67,89,1.89,44,71
+2026-12-12T17:00:00.000Z,Serie A,Lecce,Sassuolo,3.28,1.93,43,70,1.35,61,85
+2026-12-12T16:15:00.000Z,Serie B,Cesena,Palermo,3.41,1.68,50,76,1.73,48,75
+2026-12-12T19:00:00.000Z,Ligue 2,Metz,Stade de Reims,3.59,1.61,52,78,1.98,41,68
+2026-12-12T19:00:00.000Z,Stoiximan Super League,Iraklis 1908,Aris Thessaloniki,3.69,1.55,54,80,2.14,37,64
+2026-12-13T14:00:00.000Z,Serie B,Virtus Entella,Arezzo,1.48,0.74,83,96,0.74,83,96
+2026-12-13T14:00:00.000Z,Serie B,Cremonese,Carrarese,2.07,1.26,64,87,0.81,81,95
+2026-12-13T14:00:00.000Z,Serie B,Südtirol,Hellas Verona,2.27,0.83,80,95,1.44,58,82
+2026-12-13T17:00:00.000Z,Stoiximan Super League,AEK Athens,NPS Volos,2.76,2.23,35,61,0.53,90,98
+2026-12-13T16:15:00.000Z,Serie B,Avellino,Empoli,2.93,2.1,38,65,0.83,80,95
+2026-12-13T18:30:00.000Z,Serie B,Modena,Catanzaro,2.95,2.16,36,63,0.79,81,95
+2026-12-13T19:45:00.000Z,Serie A,Napoli,Milan,3.07,1.22,66,88,1.85,45,72
+2026-12-13T17:30:00.000Z,Stoiximan Super League,PAOK,Panathinaikos,3.12,0.89,78,94,2.23,35,61
+2026-12-13T17:00:00.000Z,Serie A,Parma,Fiorentina,3.21,1.35,61,85,1.86,45,71
+2026-12-13T14:00:00.000Z,Serie A,Inter,Torino,3.51,2.29,33,60,1.22,66,88
+2026-12-13T15:00:00.000Z,Stoiximan Super League,Atromitos Athens,Olympiacos FC,3.58,0.74,83,96,2.84,22,46
+2026-12-13T11:30:00.000Z,Serie A,Lazio,Roma,4.03,1.93,43,70,2.1,38,65

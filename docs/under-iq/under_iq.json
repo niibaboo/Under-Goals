@@ -1,132 +1,46 @@
 [
   {
-    "match_id": "mt_733561759",
-    "league": "Serie A",
-    "date": "2026-11-30T19:45:00.000Z",
-    "date_key": "2026-11-30",
-    "home_team": "Cagliari",
-    "away_team": "Milan",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.71,
-      "avg_conceded": 2.14,
-      "goals_list": [
-        1,
-        0,
-        0,
-        2,
-        1,
-        1,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.57,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        1,
-        3,
-        2,
-        2,
-        3,
-        2,
-        5
-      ]
-    },
-    "exp_home": 0.91,
-    "exp_away": 2.85,
-    "exp_total": 3.76,
-    "home_under15": 77,
-    "away_under15": 22,
-    "home_under25": 94,
-    "away_under25": 46
-  },
-  {
-    "match_id": "mt_988230923",
-    "league": "Serie A",
-    "date": "2026-11-30T17:30:00.000Z",
-    "date_key": "2026-11-30",
-    "home_team": "Lecce",
-    "away_team": "Atalanta",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 2.14,
-      "goals_list": [
-        1,
-        3,
-        0,
-        1,
-        1,
-        1,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.29,
-      "avg_conceded": 2.43,
-      "goals_list": [
-        3,
-        2,
-        4,
-        2,
-        0,
-        1,
-        4
-      ]
-    },
-    "exp_home": 1.62,
-    "exp_away": 2.61,
-    "exp_total": 4.23,
-    "home_under15": 52,
-    "away_under15": 27,
-    "home_under25": 78,
-    "away_under25": 52
-  },
-  {
-    "match_id": "mt_467000707",
-    "league": "Serie B",
-    "date": "2026-12-04T19:30:00.000Z",
+    "match_id": "mt_644033455",
+    "league": "Ligue 2",
+    "date": "2026-12-04T19:00:00.000Z",
     "date_key": "2026-12-04",
-    "home_team": "Pisa",
-    "away_team": "Sampdoria",
+    "home_team": "Montpellier",
+    "away_team": "Nantes",
     "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.86,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        0
+      ]
+    },
+    "away_form": {
       "n_games": 7,
       "avg_scored": 1.14,
-      "avg_conceded": 1.43,
+      "avg_conceded": 0.86,
       "goals_list": [
-        1,
-        3,
+        2,
         0,
         2,
-        1,
-        1,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        1,
         0,
-        2,
         1,
-        3,
         2,
         1
       ]
     },
-    "exp_home": 0.99,
-    "exp_away": 1.47,
-    "exp_total": 2.46,
-    "home_under15": 74,
-    "away_under15": 57,
-    "home_under25": 92,
-    "away_under25": 82
+    "exp_home": 1.27,
+    "exp_away": 0.89,
+    "exp_total": 2.16,
+    "home_under15": 64,
+    "away_under15": 78,
+    "home_under25": 86,
+    "away_under25": 94
   },
   {
     "match_id": "mt_511922131",
@@ -335,13 +249,13 @@
         4
       ]
     },
-    "exp_home": 1.35,
-    "exp_away": 2.48,
-    "exp_total": 3.83,
+    "exp_home": 1.36,
+    "exp_away": 2.5,
+    "exp_total": 3.86,
     "home_under15": 61,
     "away_under15": 29,
-    "home_under25": 85,
-    "away_under25": 55
+    "home_under25": 84,
+    "away_under25": 54
   },
   {
     "match_id": "mt_200166089",
@@ -430,178 +344,6 @@
     "away_under25": 88
   },
   {
-    "match_id": "mt_644033455",
-    "league": "Ligue 2",
-    "date": "2026-12-05T13:00:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Montpellier",
-    "away_team": "Nantes",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.86,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        1,
-        2,
-        3,
-        2,
-        3,
-        2,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 0.86,
-      "goals_list": [
-        2,
-        0,
-        2,
-        0,
-        1,
-        2,
-        1
-      ]
-    },
-    "exp_home": 1.27,
-    "exp_away": 0.89,
-    "exp_total": 2.16,
-    "home_under15": 64,
-    "away_under15": 78,
-    "home_under25": 86,
-    "away_under25": 94
-  },
-  {
-    "match_id": "mt_512888288",
-    "league": "Serie B",
-    "date": "2026-12-05T14:00:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Modena",
-    "away_team": "Arezzo",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 2.0,
-      "avg_conceded": 0.43,
-      "goals_list": [
-        3,
-        2,
-        1,
-        2,
-        2,
-        1,
-        3
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.43,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        0,
-        1,
-        0,
-        0,
-        1,
-        0,
-        1
-      ]
-    },
-    "exp_home": 1.89,
-    "exp_away": 0.37,
-    "exp_total": 2.26,
-    "home_under15": 44,
-    "away_under15": 95,
-    "home_under25": 71,
-    "away_under25": 99
-  },
-  {
-    "match_id": "mt_895333546",
-    "league": "Serie B",
-    "date": "2026-12-05T14:00:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Cesena",
-    "away_team": "Carrarese",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.71,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        0,
-        2,
-        1,
-        1,
-        2,
-        5,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.14,
-      "goals_list": [
-        1,
-        2,
-        0,
-        0,
-        1,
-        1,
-        3
-      ]
-    },
-    "exp_home": 1.44,
-    "exp_away": 0.99,
-    "exp_total": 2.43,
-    "home_under15": 58,
-    "away_under15": 74,
-    "home_under25": 82,
-    "away_under25": 92
-  },
-  {
-    "match_id": "mt_981777176",
-    "league": "Serie B",
-    "date": "2026-12-05T14:00:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Mantova",
-    "away_team": "Ascoli",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        1,
-        0,
-        1,
-        0,
-        1,
-        3,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.0,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        6,
-        2,
-        0,
-        1,
-        2,
-        1,
-        2
-      ]
-    },
-    "exp_home": 1.17,
-    "exp_away": 1.49,
-    "exp_total": 2.66,
-    "home_under15": 67,
-    "away_under15": 56,
-    "home_under25": 89,
-    "away_under25": 81
-  },
-  {
     "match_id": "mt_466829420",
     "league": "Serie A",
     "date": "2026-12-05T19:45:00.000Z",
@@ -627,108 +369,22 @@
       "avg_scored": 1.0,
       "avg_conceded": 2.14,
       "goals_list": [
-        1,
         3,
         0,
         1,
         1,
         1,
-        0
+        0,
+        1
       ]
     },
-    "exp_home": 1.73,
-    "exp_away": 0.94,
-    "exp_total": 2.67,
+    "exp_home": 1.74,
+    "exp_away": 0.95,
+    "exp_total": 2.69,
     "home_under15": 48,
-    "away_under15": 76,
+    "away_under15": 75,
     "home_under25": 75,
     "away_under25": 93
-  },
-  {
-    "match_id": "mt_024111412",
-    "league": "Serie B",
-    "date": "2026-12-05T16:15:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Padova",
-    "away_team": "L.R. Vicenza",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.29,
-      "goals_list": [
-        1,
-        2,
-        1,
-        2,
-        1,
-        1,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        2,
-        1,
-        1,
-        1,
-        2,
-        0,
-        1
-      ]
-    },
-    "exp_home": 1.53,
-    "exp_away": 1.17,
-    "exp_total": 2.7,
-    "home_under15": 55,
-    "away_under15": 67,
-    "home_under25": 80,
-    "away_under25": 89
-  },
-  {
-    "match_id": "mt_206555653",
-    "league": "Serie B",
-    "date": "2026-12-05T18:30:00.000Z",
-    "date_key": "2026-12-05",
-    "home_team": "Juve Stabia",
-    "away_team": "Benevento",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.57,
-      "goals_list": [
-        1,
-        0,
-        2,
-        1,
-        0,
-        1,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        3,
-        1,
-        0,
-        1,
-        1,
-        5,
-        0
-      ]
-    },
-    "exp_home": 1.05,
-    "exp_away": 1.69,
-    "exp_total": 2.74,
-    "home_under15": 72,
-    "away_under15": 50,
-    "home_under25": 91,
-    "away_under25": 76
   },
   {
     "match_id": "mt_022544294",
@@ -808,10 +464,10 @@
         3
       ]
     },
-    "exp_home": 0.86,
+    "exp_home": 0.87,
     "exp_away": 2.24,
-    "exp_total": 3.1,
-    "home_under15": 79,
+    "exp_total": 3.11,
+    "home_under15": 78,
     "away_under15": 34,
     "home_under25": 94,
     "away_under25": 61
@@ -851,56 +507,13 @@
         4
       ]
     },
-    "exp_home": 2.08,
+    "exp_home": 2.1,
     "exp_away": 2.58,
-    "exp_total": 4.66,
+    "exp_total": 4.68,
     "home_under15": 38,
     "away_under15": 27,
-    "home_under25": 66,
+    "home_under25": 65,
     "away_under25": 52
-  },
-  {
-    "match_id": "mt_643222329",
-    "league": "Serie B",
-    "date": "2026-12-06T18:30:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Virtus Entella",
-    "away_team": "Empoli",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 0.43,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        0,
-        1,
-        0,
-        0,
-        0,
-        2,
-        0
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.0,
-      "avg_conceded": 2.29,
-      "goals_list": [
-        0,
-        1,
-        2,
-        2,
-        0,
-        0,
-        2
-      ]
-    },
-    "exp_home": 1.05,
-    "exp_away": 1.16,
-    "exp_total": 2.21,
-    "home_under15": 72,
-    "away_under15": 68,
-    "home_under25": 91,
-    "away_under25": 89
   },
   {
     "match_id": "mt_024847711",
@@ -946,49 +559,6 @@
     "away_under25": 88
   },
   {
-    "match_id": "mt_378666801",
-    "league": "Serie B",
-    "date": "2026-12-06T14:00:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Avellino",
-    "away_team": "S\u00fcdtirol",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        1,
-        0,
-        1,
-        2,
-        1,
-        4,
-        1
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 0.86,
-      "avg_conceded": 1.71,
-      "goals_list": [
-        1,
-        0,
-        1,
-        2,
-        1,
-        1,
-        0
-      ]
-    },
-    "exp_home": 1.68,
-    "exp_away": 0.68,
-    "exp_total": 2.36,
-    "home_under15": 50,
-    "away_under15": 85,
-    "home_under25": 76,
-    "away_under25": 97
-  },
-  {
     "match_id": "mt_155684177",
     "league": "Serie A",
     "date": "2026-12-06T11:30:00.000Z",
@@ -1024,8 +594,8 @@
       ]
     },
     "exp_home": 1.27,
-    "exp_away": 1.21,
-    "exp_total": 2.48,
+    "exp_away": 1.22,
+    "exp_total": 2.49,
     "home_under15": 64,
     "away_under15": 66,
     "home_under25": 86,
@@ -1066,12 +636,12 @@
         1
       ]
     },
-    "exp_home": 1.68,
+    "exp_home": 1.67,
     "exp_away": 0.91,
-    "exp_total": 2.59,
+    "exp_total": 2.58,
     "home_under15": 50,
     "away_under15": 77,
-    "home_under25": 76,
+    "home_under25": 77,
     "away_under25": 94
   },
   {
@@ -1161,49 +731,6 @@
     "away_under25": 95
   },
   {
-    "match_id": "mt_739444926",
-    "league": "Serie B",
-    "date": "2026-12-06T14:00:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Cremonese",
-    "away_team": "Catanzaro",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.43,
-      "avg_conceded": 0.71,
-      "goals_list": [
-        0,
-        2,
-        2,
-        4,
-        0,
-        0,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 1.57,
-      "avg_conceded": 1.86,
-      "goals_list": [
-        2,
-        1,
-        1,
-        1,
-        0,
-        3,
-        3
-      ]
-    },
-    "exp_home": 1.79,
-    "exp_away": 1.01,
-    "exp_total": 2.8,
-    "home_under15": 47,
-    "away_under15": 73,
-    "home_under25": 73,
-    "away_under25": 92
-  },
-  {
     "match_id": "mt_643138823",
     "league": "Stoiximan Super League",
     "date": "2026-12-06T14:00:00.000Z",
@@ -1245,49 +772,6 @@
     "away_under15": 47,
     "home_under25": 88,
     "away_under25": 74
-  },
-  {
-    "match_id": "mt_150999031",
-    "league": "Serie B",
-    "date": "2026-12-06T16:15:00.000Z",
-    "date_key": "2026-12-06",
-    "home_team": "Hellas Verona",
-    "away_team": "Palermo",
-    "home_form": {
-      "n_games": 7,
-      "avg_scored": 1.14,
-      "avg_conceded": 1.0,
-      "goals_list": [
-        1,
-        1,
-        3,
-        0,
-        0,
-        1,
-        2
-      ]
-    },
-    "away_form": {
-      "n_games": 7,
-      "avg_scored": 2.43,
-      "avg_conceded": 1.43,
-      "goals_list": [
-        2,
-        3,
-        3,
-        1,
-        1,
-        4,
-        3
-      ]
-    },
-    "exp_home": 1.26,
-    "exp_away": 1.73,
-    "exp_total": 2.99,
-    "home_under15": 64,
-    "away_under15": 48,
-    "home_under25": 87,
-    "away_under25": 75
   },
   {
     "match_id": "mt_895452236",
@@ -1342,15 +826,15 @@
     "home_form": {
       "n_games": 7,
       "avg_scored": 2.57,
-      "avg_conceded": 1.43,
+      "avg_conceded": 1.29,
       "goals_list": [
-        1,
         3,
         2,
         2,
         3,
         2,
-        5
+        5,
+        1
       ]
     },
     "away_form": {
@@ -1367,13 +851,13 @@
         0
       ]
     },
-    "exp_home": 2.85,
-    "exp_away": 1.01,
-    "exp_total": 3.86,
+    "exp_home": 2.87,
+    "exp_away": 0.94,
+    "exp_total": 3.81,
     "home_under15": 22,
-    "away_under15": 73,
-    "home_under25": 46,
-    "away_under25": 92
+    "away_under15": 76,
+    "home_under25": 45,
+    "away_under25": 93
   },
   {
     "match_id": "mt_644908604",
@@ -1398,25 +882,25 @@
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 2.29,
+      "avg_scored": 2.14,
       "avg_conceded": 2.43,
       "goals_list": [
-        3,
         2,
         4,
         2,
         0,
         1,
-        4
+        4,
+        2
       ]
     },
-    "exp_home": 3.3,
-    "exp_away": 1.43,
-    "exp_total": 4.73,
+    "exp_home": 3.31,
+    "exp_away": 1.35,
+    "exp_total": 4.66,
     "home_under15": 16,
-    "away_under15": 58,
+    "away_under15": 61,
     "home_under25": 36,
-    "away_under25": 83
+    "away_under25": 85
   },
   {
     "match_id": "mt_022357058",
@@ -1453,12 +937,12 @@
         0
       ]
     },
-    "exp_home": 1.27,
+    "exp_home": 1.26,
     "exp_away": 0.94,
-    "exp_total": 2.21,
+    "exp_total": 2.2,
     "home_under15": 64,
     "away_under15": 76,
-    "home_under25": 86,
+    "home_under25": 87,
     "away_under25": 93
   },
   {
@@ -1507,7 +991,7 @@
   {
     "match_id": "mt_377488724",
     "league": "Ligue 2",
-    "date": "2026-12-07T18:45:00.000Z",
+    "date": "2026-12-07T19:45:00.000Z",
     "date_key": "2026-12-07",
     "home_team": "Rodez AF",
     "away_team": "Stade de Reims",
@@ -1570,25 +1054,25 @@
     },
     "away_form": {
       "n_games": 7,
-      "avg_scored": 0.71,
+      "avg_scored": 0.57,
       "avg_conceded": 2.14,
       "goals_list": [
-        1,
         0,
         0,
         2,
         1,
         1,
+        0,
         0
       ]
     },
     "exp_home": 1.86,
-    "exp_away": 1.21,
-    "exp_total": 3.07,
+    "exp_away": 1.09,
+    "exp_total": 2.95,
     "home_under15": 45,
-    "away_under15": 66,
+    "away_under15": 70,
     "home_under25": 71,
-    "away_under25": 88
+    "away_under25": 90
   },
   {
     "match_id": "mt_378666874",
@@ -1829,23 +1313,23 @@
     "away_form": {
       "n_games": 7,
       "avg_scored": 1.43,
-      "avg_conceded": 0.71,
+      "avg_conceded": 0.86,
       "goals_list": [
-        1,
         0,
         1,
         2,
         1,
         4,
+        1,
         1
       ]
     },
-    "exp_home": 0.81,
+    "exp_home": 0.9,
     "exp_away": 1.16,
-    "exp_total": 1.97,
-    "home_under15": 81,
+    "exp_total": 2.06,
+    "home_under15": 77,
     "away_under15": 68,
-    "home_under25": 95,
+    "home_under25": 94,
     "away_under25": 89
   },
   {
@@ -1901,15 +1385,15 @@
     "home_form": {
       "n_games": 7,
       "avg_scored": 1.57,
-      "avg_conceded": 1.86,
+      "avg_conceded": 1.71,
       "goals_list": [
-        2,
         1,
         1,
         1,
         0,
         3,
-        3
+        3,
+        2
       ]
     },
     "away_form": {
@@ -1927,12 +1411,12 @@
       ]
     },
     "exp_home": 1.58,
-    "exp_away": 0.89,
-    "exp_total": 2.47,
+    "exp_away": 0.84,
+    "exp_total": 2.42,
     "home_under15": 53,
-    "away_under15": 78,
+    "away_under15": 79,
     "home_under25": 79,
-    "away_under25": 94
+    "away_under25": 95
   },
   {
     "match_id": "mt_981777187",
@@ -2019,5 +1503,1381 @@
     "away_under15": 57,
     "home_under25": 83,
     "away_under25": 82
+  },
+  {
+    "match_id": "mt_511922192",
+    "league": "Ligue 2",
+    "date": "2026-12-11T19:00:00.000Z",
+    "date_key": "2026-12-11",
+    "home_team": "Nantes",
+    "away_team": "Annecy FC",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        2,
+        0,
+        2,
+        0,
+        1,
+        2,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 1.86,
+      "goals_list": [
+        1,
+        1,
+        1,
+        3,
+        0,
+        0,
+        4
+      ]
+    },
+    "exp_home": 1.52,
+    "exp_away": 1.04,
+    "exp_total": 2.56,
+    "home_under15": 55,
+    "away_under15": 72,
+    "home_under25": 80,
+    "away_under25": 91
+  },
+  {
+    "match_id": "mt_988311838",
+    "league": "Ligue 2",
+    "date": "2026-12-11T19:00:00.000Z",
+    "date_key": "2026-12-11",
+    "home_team": "Stade Lavallois",
+    "away_team": "USL Dunkerque",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.43,
+      "goals_list": [
+        1,
+        2,
+        3,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        0,
+        0,
+        3,
+        1,
+        0,
+        3,
+        3
+      ]
+    },
+    "exp_home": 1.17,
+    "exp_away": 1.46,
+    "exp_total": 2.63,
+    "home_under15": 67,
+    "away_under15": 57,
+    "home_under25": 89,
+    "away_under25": 82
+  },
+  {
+    "match_id": "mt_200166015",
+    "league": "Ligue 2",
+    "date": "2026-12-11T19:00:00.000Z",
+    "date_key": "2026-12-11",
+    "home_team": "US Boulogne C\u00f4te-d'Opale",
+    "away_team": "Rodez AF",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.0,
+      "goals_list": [
+        1,
+        1,
+        2,
+        1,
+        0,
+        3,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.71,
+      "goals_list": [
+        3,
+        0,
+        0,
+        2,
+        1,
+        0,
+        3
+      ]
+    },
+    "exp_home": 1.56,
+    "exp_away": 1.07,
+    "exp_total": 2.63,
+    "home_under15": 54,
+    "away_under15": 71,
+    "home_under25": 79,
+    "away_under25": 91
+  },
+  {
+    "match_id": "mt_733699361",
+    "league": "Ligue 2",
+    "date": "2026-12-11T19:00:00.000Z",
+    "date_key": "2026-12-11",
+    "home_team": "Nancy",
+    "away_team": "Clermont Foot",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 2.0,
+      "avg_conceded": 0.71,
+      "goals_list": [
+        4,
+        1,
+        2,
+        1,
+        4,
+        1,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 2.0,
+      "goals_list": [
+        1,
+        2,
+        3,
+        0,
+        1,
+        1,
+        2
+      ]
+    },
+    "exp_home": 2.41,
+    "exp_away": 0.94,
+    "exp_total": 3.35,
+    "home_under15": 31,
+    "away_under15": 76,
+    "home_under25": 57,
+    "away_under25": 93
+  },
+  {
+    "match_id": "mt_899755968",
+    "league": "Ligue 2",
+    "date": "2026-12-11T19:00:00.000Z",
+    "date_key": "2026-12-11",
+    "home_team": "Guingamp",
+    "away_team": "Dijon",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.71,
+      "goals_list": [
+        1,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.86,
+      "avg_conceded": 1.57,
+      "goals_list": [
+        2,
+        4,
+        2,
+        1,
+        3,
+        1,
+        0
+      ]
+    },
+    "exp_home": 1.34,
+    "exp_away": 2.03,
+    "exp_total": 3.37,
+    "home_under15": 61,
+    "away_under15": 40,
+    "home_under25": 85,
+    "away_under25": 67
+  },
+  {
+    "match_id": "mt_022357001",
+    "league": "Serie A",
+    "date": "2026-12-11T19:45:00.000Z",
+    "date_key": "2026-12-11",
+    "home_team": "Udinese",
+    "away_team": "Frosinone",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.71,
+      "avg_conceded": 1.86,
+      "goals_list": [
+        0,
+        0,
+        0,
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 2.71,
+      "avg_conceded": 1.86,
+      "goals_list": [
+        4,
+        4,
+        5,
+        2,
+        0,
+        1,
+        3
+      ]
+    },
+    "exp_home": 1.1,
+    "exp_away": 2.69,
+    "exp_total": 3.79,
+    "home_under15": 70,
+    "away_under15": 25,
+    "home_under25": 90,
+    "away_under25": 50
+  },
+  {
+    "match_id": "mt_739291137",
+    "league": "Stoiximan Super League",
+    "date": "2026-12-12T17:30:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "APO Levadiakos",
+    "away_team": "Asteras Aktor",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.71,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        0,
+        0,
+        0,
+        3,
+        1,
+        1,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.71,
+      "avg_conceded": 1.43,
+      "goals_list": [
+        2,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "exp_home": 0.94,
+    "exp_away": 0.68,
+    "exp_total": 1.62,
+    "home_under15": 76,
+    "away_under15": 85,
+    "home_under25": 93,
+    "away_under25": 97
+  },
+  {
+    "match_id": "mt_377145348",
+    "league": "Serie A",
+    "date": "2026-12-12T14:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Cagliari",
+    "away_team": "Venezia",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.57,
+      "avg_conceded": 2.14,
+      "goals_list": [
+        0,
+        0,
+        2,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.43,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    "exp_home": 0.76,
+    "exp_away": 0.97,
+    "exp_total": 1.73,
+    "home_under15": 82,
+    "away_under15": 75,
+    "home_under25": 96,
+    "away_under25": 93
+  },
+  {
+    "match_id": "mt_206555665",
+    "league": "Serie B",
+    "date": "2026-12-12T14:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Juve Stabia",
+    "away_team": "Padova",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.86,
+      "avg_conceded": 1.57,
+      "goals_list": [
+        1,
+        0,
+        2,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        0
+      ]
+    },
+    "exp_home": 0.98,
+    "exp_away": 1.35,
+    "exp_total": 2.33,
+    "home_under15": 74,
+    "away_under15": 61,
+    "home_under25": 92,
+    "away_under25": 85
+  },
+  {
+    "match_id": "mt_644033400",
+    "league": "Ligue 2",
+    "date": "2026-12-12T13:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Pau FC",
+    "away_team": "Saint-\u00c9tienne",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.86,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        2,
+        3,
+        2,
+        2,
+        3,
+        0,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 0.71,
+      "goals_list": [
+        2,
+        2,
+        1,
+        1,
+        0,
+        2,
+        1
+      ]
+    },
+    "exp_home": 1.14,
+    "exp_away": 1.28,
+    "exp_total": 2.42,
+    "home_under15": 68,
+    "away_under15": 63,
+    "home_under25": 89,
+    "away_under25": 86
+  },
+  {
+    "match_id": "mt_733561760",
+    "league": "Serie A",
+    "date": "2026-12-12T19:45:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Como",
+    "away_team": "Bologna",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 2.0,
+      "avg_conceded": 0.57,
+      "goals_list": [
+        3,
+        2,
+        3,
+        1,
+        0,
+        2,
+        3
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.71,
+      "avg_conceded": 1.14,
+      "goals_list": [
+        1,
+        2,
+        4,
+        2,
+        2,
+        1,
+        0
+      ]
+    },
+    "exp_home": 1.52,
+    "exp_away": 0.93,
+    "exp_total": 2.45,
+    "home_under15": 55,
+    "away_under15": 76,
+    "home_under25": 80,
+    "away_under25": 93
+  },
+  {
+    "match_id": "mt_981777118",
+    "league": "Serie B",
+    "date": "2026-12-12T14:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Mantova",
+    "away_team": "Benevento",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.0,
+      "goals_list": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        3,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.57,
+      "avg_conceded": 1.43,
+      "goals_list": [
+        3,
+        1,
+        0,
+        1,
+        1,
+        5,
+        0
+      ]
+    },
+    "exp_home": 1.26,
+    "exp_away": 1.24,
+    "exp_total": 2.5,
+    "home_under15": 64,
+    "away_under15": 65,
+    "home_under25": 87,
+    "away_under25": 87
+  },
+  {
+    "match_id": "mt_467000771",
+    "league": "Serie B",
+    "date": "2026-12-12T18:30:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Sampdoria",
+    "away_team": "L.R. Vicenza",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 1.0,
+      "goals_list": [
+        1,
+        0,
+        2,
+        1,
+        3,
+        2,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.86,
+      "goals_list": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        0,
+        1
+      ]
+    },
+    "exp_home": 1.79,
+    "exp_away": 0.99,
+    "exp_total": 2.78,
+    "home_under15": 47,
+    "away_under15": 74,
+    "home_under25": 73,
+    "away_under25": 92
+  },
+  {
+    "match_id": "mt_981610086",
+    "league": "Stoiximan Super League",
+    "date": "2026-12-12T15:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "PS Kalamata",
+    "away_team": "Panetolikos",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.57,
+      "avg_conceded": 2.0,
+      "goals_list": [
+        3,
+        4,
+        0,
+        1,
+        1,
+        0,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.14,
+      "avg_conceded": 2.29,
+      "goals_list": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "exp_home": 2.23,
+    "exp_away": 0.68,
+    "exp_total": 2.91,
+    "home_under15": 35,
+    "away_under15": 85,
+    "home_under25": 61,
+    "away_under25": 97
+  },
+  {
+    "match_id": "mt_466277621",
+    "league": "Ligue 2",
+    "date": "2026-12-12T13:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Red Star FC",
+    "away_team": "Grenoble Foot 38",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 1.71,
+      "goals_list": [
+        3,
+        3,
+        0,
+        1,
+        1,
+        0,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.86,
+      "avg_conceded": 1.86,
+      "goals_list": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        3,
+        0
+      ]
+    },
+    "exp_home": 1.77,
+    "exp_away": 1.19,
+    "exp_total": 2.96,
+    "home_under15": 47,
+    "away_under15": 67,
+    "home_under25": 74,
+    "away_under25": 88
+  },
+  {
+    "match_id": "mt_024111443",
+    "league": "Serie B",
+    "date": "2026-12-12T14:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Pisa",
+    "away_team": "Ascoli",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.43,
+      "goals_list": [
+        1,
+        3,
+        0,
+        2,
+        1,
+        1,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 2.0,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        6,
+        2,
+        0,
+        1,
+        2,
+        1,
+        2
+      ]
+    },
+    "exp_home": 1.17,
+    "exp_away": 1.89,
+    "exp_total": 3.06,
+    "home_under15": 67,
+    "away_under15": 44,
+    "home_under25": 89,
+    "away_under25": 71
+  },
+  {
+    "match_id": "mt_200713212",
+    "league": "Serie A",
+    "date": "2026-12-12T17:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Lecce",
+    "away_team": "Sassuolo",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 2.14,
+      "goals_list": [
+        3,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.86,
+      "avg_conceded": 3.0,
+      "goals_list": [
+        2,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0
+      ]
+    },
+    "exp_home": 1.93,
+    "exp_away": 1.35,
+    "exp_total": 3.28,
+    "home_under15": 43,
+    "away_under15": 61,
+    "home_under25": 70,
+    "away_under25": 85
+  },
+  {
+    "match_id": "mt_739444991",
+    "league": "Serie B",
+    "date": "2026-12-12T16:15:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Cesena",
+    "away_team": "Palermo",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.71,
+      "avg_conceded": 1.0,
+      "goals_list": [
+        0,
+        2,
+        1,
+        1,
+        2,
+        5,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 2.43,
+      "avg_conceded": 1.43,
+      "goals_list": [
+        2,
+        3,
+        3,
+        1,
+        1,
+        4,
+        3
+      ]
+    },
+    "exp_home": 1.68,
+    "exp_away": 1.73,
+    "exp_total": 3.41,
+    "home_under15": 50,
+    "away_under15": 48,
+    "home_under25": 76,
+    "away_under25": 75
+  },
+  {
+    "match_id": "mt_022544253",
+    "league": "Ligue 2",
+    "date": "2026-12-12T19:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Metz",
+    "away_team": "Stade de Reims",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 2.0,
+      "avg_conceded": 2.14,
+      "goals_list": [
+        2,
+        2,
+        3,
+        1,
+        1,
+        3,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 1.14,
+      "goals_list": [
+        1,
+        0,
+        4,
+        1,
+        2,
+        2,
+        0
+      ]
+    },
+    "exp_home": 1.61,
+    "exp_away": 1.98,
+    "exp_total": 3.59,
+    "home_under15": 52,
+    "away_under15": 41,
+    "home_under25": 78,
+    "away_under25": 68
+  },
+  {
+    "match_id": "mt_150304404",
+    "league": "Stoiximan Super League",
+    "date": "2026-12-12T19:00:00.000Z",
+    "date_key": "2026-12-12",
+    "home_team": "Iraklis 1908",
+    "away_team": "Aris Thessaloniki",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.71,
+      "avg_conceded": 2.0,
+      "goals_list": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        2,
+        3
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.71,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        3,
+        2,
+        3,
+        0,
+        3,
+        1,
+        0
+      ]
+    },
+    "exp_home": 1.55,
+    "exp_away": 2.14,
+    "exp_total": 3.69,
+    "home_under15": 54,
+    "away_under15": 37,
+    "home_under25": 80,
+    "away_under25": 64
+  },
+  {
+    "match_id": "mt_378666883",
+    "league": "Serie B",
+    "date": "2026-12-13T14:00:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Virtus Entella",
+    "away_team": "Arezzo",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.43,
+      "avg_conceded": 1.43,
+      "goals_list": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.43,
+      "avg_conceded": 1.43,
+      "goals_list": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "exp_home": 0.74,
+    "exp_away": 0.74,
+    "exp_total": 1.48,
+    "home_under15": 83,
+    "away_under15": 83,
+    "home_under25": 96,
+    "away_under25": 96
+  },
+  {
+    "match_id": "mt_150999003",
+    "league": "Serie B",
+    "date": "2026-12-13T14:00:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Cremonese",
+    "away_team": "Carrarese",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 0.71,
+      "goals_list": [
+        0,
+        2,
+        2,
+        4,
+        0,
+        0,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.14,
+      "goals_list": [
+        1,
+        2,
+        0,
+        0,
+        1,
+        1,
+        3
+      ]
+    },
+    "exp_home": 1.26,
+    "exp_away": 0.81,
+    "exp_total": 2.07,
+    "home_under15": 64,
+    "away_under15": 81,
+    "home_under25": 87,
+    "away_under25": 95
+  },
+  {
+    "match_id": "mt_643222330",
+    "league": "Serie B",
+    "date": "2026-12-13T14:00:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "S\u00fcdtirol",
+    "away_team": "Hellas Verona",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.86,
+      "avg_conceded": 1.71,
+      "goals_list": [
+        1,
+        0,
+        1,
+        2,
+        1,
+        1,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.14,
+      "avg_conceded": 1.0,
+      "goals_list": [
+        1,
+        1,
+        3,
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    "exp_home": 0.83,
+    "exp_away": 1.44,
+    "exp_total": 2.27,
+    "home_under15": 80,
+    "away_under15": 58,
+    "home_under25": 95,
+    "away_under25": 82
+  },
+  {
+    "match_id": "mt_378085561",
+    "league": "Stoiximan Super League",
+    "date": "2026-12-13T17:00:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "AEK Athens",
+    "away_team": "NPS Volos",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 2.29,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        2,
+        3,
+        5,
+        0,
+        2,
+        1,
+        3
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 0.43,
+      "avg_conceded": 1.57,
+      "goals_list": [
+        2,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "exp_home": 2.23,
+    "exp_away": 0.53,
+    "exp_total": 2.76,
+    "home_under15": 35,
+    "away_under15": 90,
+    "home_under25": 61,
+    "away_under25": 98
+  },
+  {
+    "match_id": "mt_895333598",
+    "league": "Serie B",
+    "date": "2026-12-13T16:15:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Avellino",
+    "away_team": "Empoli",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        0,
+        1,
+        2,
+        1,
+        4,
+        1,
+        1
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 2.29,
+      "goals_list": [
+        0,
+        1,
+        2,
+        2,
+        0,
+        0,
+        2
+      ]
+    },
+    "exp_home": 2.1,
+    "exp_away": 0.83,
+    "exp_total": 2.93,
+    "home_under15": 38,
+    "away_under15": 80,
+    "home_under25": 65,
+    "away_under25": 95
+  },
+  {
+    "match_id": "mt_512888222",
+    "league": "Serie B",
+    "date": "2026-12-13T18:30:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Modena",
+    "away_team": "Catanzaro",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 2.0,
+      "avg_conceded": 0.43,
+      "goals_list": [
+        3,
+        2,
+        1,
+        2,
+        2,
+        1,
+        3
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.57,
+      "avg_conceded": 1.71,
+      "goals_list": [
+        1,
+        1,
+        1,
+        0,
+        3,
+        3,
+        2
+      ]
+    },
+    "exp_home": 2.16,
+    "exp_away": 0.79,
+    "exp_total": 2.95,
+    "home_under15": 36,
+    "away_under15": 81,
+    "home_under25": 63,
+    "away_under25": 95
+  },
+  {
+    "match_id": "mt_644908663",
+    "league": "Serie A",
+    "date": "2026-12-13T19:45:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Napoli",
+    "away_team": "Milan",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.14,
+      "goals_list": [
+        0,
+        3,
+        4,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 2.57,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        3,
+        2,
+        2,
+        3,
+        2,
+        5,
+        1
+      ]
+    },
+    "exp_home": 1.22,
+    "exp_away": 1.85,
+    "exp_total": 3.07,
+    "home_under15": 66,
+    "away_under15": 45,
+    "home_under25": 88,
+    "away_under25": 72
+  },
+  {
+    "match_id": "mt_206963369",
+    "league": "Stoiximan Super League",
+    "date": "2026-12-13T17:30:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "PAOK",
+    "away_team": "Panathinaikos",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.86,
+      "avg_conceded": 1.57,
+      "goals_list": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        4,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 2.29,
+      "avg_conceded": 0.43,
+      "goals_list": [
+        0,
+        5,
+        1,
+        2,
+        2,
+        2,
+        4
+      ]
+    },
+    "exp_home": 0.89,
+    "exp_away": 2.23,
+    "exp_total": 3.12,
+    "home_under15": 78,
+    "away_under15": 35,
+    "home_under25": 94,
+    "away_under25": 61
+  },
+  {
+    "match_id": "mt_511496557",
+    "league": "Serie A",
+    "date": "2026-12-13T17:00:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Parma",
+    "away_team": "Fiorentina",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 0.86,
+      "avg_conceded": 2.14,
+      "goals_list": [
+        0,
+        1,
+        0,
+        3,
+        1,
+        1,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.43,
+      "avg_conceded": 2.14,
+      "goals_list": [
+        1,
+        1,
+        2,
+        4,
+        2,
+        0,
+        0
+      ]
+    },
+    "exp_home": 1.35,
+    "exp_away": 1.86,
+    "exp_total": 3.21,
+    "home_under15": 61,
+    "away_under15": 45,
+    "home_under25": 85,
+    "away_under25": 71
+  },
+  {
+    "match_id": "mt_155684188",
+    "league": "Serie A",
+    "date": "2026-12-13T14:00:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Inter",
+    "away_team": "Torino",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 2.57,
+      "avg_conceded": 1.29,
+      "goals_list": [
+        3,
+        2,
+        2,
+        1,
+        2,
+        4,
+        4
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 1.29,
+      "avg_conceded": 1.57,
+      "goals_list": [
+        3,
+        3,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "exp_home": 2.29,
+    "exp_away": 1.22,
+    "exp_total": 3.51,
+    "home_under15": 33,
+    "away_under15": 66,
+    "home_under25": 60,
+    "away_under25": 88
+  },
+  {
+    "match_id": "mt_024847722",
+    "league": "Stoiximan Super League",
+    "date": "2026-12-13T15:00:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Atromitos Athens",
+    "away_team": "Olympiacos FC",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 1.0,
+      "avg_conceded": 1.71,
+      "goals_list": [
+        1,
+        1,
+        1,
+        3,
+        0,
+        1,
+        0
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 2.86,
+      "avg_conceded": 0.71,
+      "goals_list": [
+        1,
+        2,
+        5,
+        3,
+        1,
+        6,
+        2
+      ]
+    },
+    "exp_home": 0.74,
+    "exp_away": 2.84,
+    "exp_total": 3.58,
+    "home_under15": 83,
+    "away_under15": 22,
+    "home_under25": 96,
+    "away_under25": 46
+  },
+  {
+    "match_id": "mt_466829446",
+    "league": "Serie A",
+    "date": "2026-12-13T11:30:00.000Z",
+    "date_key": "2026-12-13",
+    "home_team": "Lazio",
+    "away_team": "Roma",
+    "home_form": {
+      "n_games": 7,
+      "avg_scored": 2.71,
+      "avg_conceded": 0.86,
+      "goals_list": [
+        3,
+        2,
+        6,
+        2,
+        1,
+        3,
+        2
+      ]
+    },
+    "away_form": {
+      "n_games": 7,
+      "avg_scored": 3.71,
+      "avg_conceded": 1.14,
+      "goals_list": [
+        2,
+        3,
+        4,
+        5,
+        3,
+        5,
+        4
+      ]
+    },
+    "exp_home": 1.93,
+    "exp_away": 2.1,
+    "exp_total": 4.03,
+    "home_under15": 43,
+    "away_under15": 38,
+    "home_under25": 70,
+    "away_under25": 65
   }
 ]
