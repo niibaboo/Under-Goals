@@ -1,51 +1,36 @@
 Type,Date,League,Team,HomeAway,Opponent,Value,Games
-Cold Form (avg),2026-12-05T19:45:00.000Z,Serie A,Lecce,Away,Napoli,0.8,1/1/1/0/1
-Cold Form (avg),2026-12-05T13:00:00.000Z,Ligue 2,Red Star FC,Away,USL Dunkerque,0.8,0/1/1/0/2
-Cold Form (avg),2026-12-06T17:30:00.000Z,Stoiximan Super League,NPS Volos,Away,PAOK,0.2,0/0/1/0/0
-Cold Form (avg),2026-12-06T14:00:00.000Z,Stoiximan Super League,Asteras Aktor,Home,AE Kifisia,0.4,0/1/1/0/0
-Cold Form (avg),2026-12-06T11:30:00.000Z,Serie A,Torino,Away,Genoa,0.6,1/0/1/0/1
-Cold Form (avg),2026-12-06T13:00:00.000Z,Stoiximan Super League,PS Kalamata,Home,APO Levadiakos,0.8,0/1/1/0/2
-Cold Form (avg),2026-12-06T16:00:00.000Z,Stoiximan Super League,OFI Crete,Home,Iraklis 1908,0.8,2/1/0/0/1
-Cold Form (avg),2026-12-07T17:00:00.000Z,Stoiximan Super League,Panetolikos,Home,Atromitos Athens,0.2,0/0/0/1/0
-Cold Form (avg),2026-12-07T17:30:00.000Z,Serie A,Venezia,Home,Sassuolo,0.4,0/0/2/0/0
-Cold Form (avg),2026-12-07T17:30:00.000Z,Serie A,Sassuolo,Away,Venezia,0.8,2/2/0/0/0
 Cold Form (avg),2026-12-07T19:45:00.000Z,Serie A,Cagliari,Away,Fiorentina,0.8,2/1/1/0/0
-Cold Form (avg),2026-12-08T14:00:00.000Z,Serie B,Pisa,Away,Carrarese,0.8,0/2/1/1/0
-Cold Form (avg),2026-12-09T19:00:00.000Z,Serie B,Arezzo,Home,Cesena,0.4,0/0/1/0/1
-Cold Form (avg),2026-12-09T19:00:00.000Z,Serie B,Virtus Entella,Away,Catanzaro,0.4,0/0/0/2/0
+Cold Form (avg),2026-12-09T19:00:00.000Z,Serie B,Arezzo,Home,Cesena,0.4,0/1/0/1/0
+Cold Form (avg),2026-12-09T19:00:00.000Z,Serie B,Virtus Entella,Away,Catanzaro,0.6,0/0/2/0/1
+Cold Form (avg),2026-12-11T19:00:00.000Z,Ligue 2,Clermont Foot,Away,Nancy,0.8,0/1/1/2/0
 Cold Form (avg),2026-12-12T15:00:00.000Z,Stoiximan Super League,Panetolikos,Away,PS Kalamata,0.2,0/0/0/1/0
-Cold Form (avg),2026-12-12T17:30:00.000Z,Stoiximan Super League,Asteras Aktor,Away,APO Levadiakos,0.4,0/1/1/0/0
 Cold Form (avg),2026-12-12T14:00:00.000Z,Serie A,Venezia,Away,Cagliari,0.4,0/0/2/0/0
+Cold Form (avg),2026-12-12T16:30:00.000Z,Stoiximan Super League,Asteras Aktor,Away,APO Levadiakos,0.6,1/1/0/0/1
 Cold Form (avg),2026-12-12T14:00:00.000Z,Serie A,Cagliari,Home,Venezia,0.8,2/1/1/0/0
-Cold Form (avg),2026-12-12T15:00:00.000Z,Stoiximan Super League,PS Kalamata,Home,Panetolikos,0.8,0/1/1/0/2
-Cold Form (avg),2026-12-12T13:00:00.000Z,Ligue 2,Red Star FC,Home,Grenoble Foot 38,0.8,0/1/1/0/2
-Cold Form (avg),2026-12-12T14:00:00.000Z,Serie B,Pisa,Home,Ascoli,0.8,0/2/1/1/0
-Cold Form (avg),2026-12-12T17:00:00.000Z,Serie A,Lecce,Home,Sassuolo,0.8,1/1/1/0/1
+Cold Form (avg),2026-12-12T13:00:00.000Z,Ligue 2,Saint-Étienne,Away,Pau FC,0.8,1/0/2/1/0
+Cold Form (avg),2026-12-12T17:00:00.000Z,Serie A,Lecce,Home,Sassuolo,0.8,1/1/0/1/1
 Cold Form (avg),2026-12-12T17:00:00.000Z,Serie A,Sassuolo,Away,Lecce,0.8,2/2/0/0/0
-Cold Form (avg),2026-12-13T17:00:00.000Z,Stoiximan Super League,NPS Volos,Away,AEK Athens,0.2,0/0/1/0/0
-Cold Form (avg),2026-12-13T14:00:00.000Z,Serie B,Virtus Entella,Home,Arezzo,0.4,0/0/0/2/0
-Cold Form (avg),2026-12-13T14:00:00.000Z,Serie B,Arezzo,Away,Virtus Entella,0.4,0/0/1/0/1
-Cold Form (avg),2026-12-13T14:00:00.000Z,Serie A,Torino,Away,Inter,0.6,1/0/1/0/1
-Cold Form (avg),2026-12-14T17:00:00.000Z,Stoiximan Super League,OFI Crete,Away,AE Kifisia,0.8,2/1/0/0/1
-Real Cold Streak (consecutive),2026-12-04T19:00:00.000Z,Ligue 2,Stade Lavallois,Away,Annecy FC,4,0/1/0/1
-Real Cold Streak (consecutive),2026-12-05T19:45:00.000Z,Serie A,Lecce,Away,Napoli,6,0/1/1/1/0/1
-Real Cold Streak (consecutive),2026-12-05T19:45:00.000Z,Serie A,Napoli,Home,Lecce,4,0/1/1/0
-Real Cold Streak (consecutive),2026-12-06T17:30:00.000Z,Stoiximan Super League,NPS Volos,Away,PAOK,6,0/0/0/1/0/0
-Real Cold Streak (consecutive),2026-12-06T14:00:00.000Z,Stoiximan Super League,Asteras Aktor,Home,AE Kifisia,6,1/0/1/1/0/0
-Real Cold Streak (consecutive),2026-12-06T11:30:00.000Z,Serie A,Torino,Away,Genoa,5,1/0/1/0/1
-Real Cold Streak (consecutive),2026-12-06T16:00:00.000Z,Stoiximan Super League,OFI Crete,Home,Iraklis 1908,4,1/0/0/1
-Real Cold Streak (consecutive),2026-12-07T17:00:00.000Z,Stoiximan Super League,Panetolikos,Home,Atromitos Athens,7,0/0/0/0/0/1/0
+Cold Form (avg),2026-12-12T15:30:00.000Z,Stoiximan Super League,Aris Thessaloniki,Away,Iraklis 1908,0.8,0/3/1/0/0
+Cold Form (avg),2026-12-13T17:00:00.000Z,Stoiximan Super League,NPS Volos,Away,AEK Athens,0.2,0/1/0/0/0
+Cold Form (avg),2026-12-13T14:00:00.000Z,Serie B,Arezzo,Away,Virtus Entella,0.4,0/1/0/1/0
+Cold Form (avg),2026-12-13T19:45:00.000Z,Serie A,Napoli,Home,Milan,0.4,0/1/1/0/0
+Cold Form (avg),2026-12-13T14:00:00.000Z,Serie B,Virtus Entella,Home,Arezzo,0.6,0/0/2/0/1
+Cold Form (avg),2026-12-13T14:00:00.000Z,Serie A,Torino,Away,Inter,0.8,0/1/0/1/2
+Cold Form (avg),2026-12-14T19:45:00.000Z,Ligue 2,Sochaux,Home,Montpellier,0.6,1/0/0/2/0
+Cold Form (avg),2026-12-14T17:00:00.000Z,Stoiximan Super League,OFI Crete,Away,AE Kifisia,0.8,1/0/0/1/2
 Real Cold Streak (consecutive),2026-12-07T19:45:00.000Z,Serie A,Cagliari,Away,Fiorentina,4,1/1/0/0
-Real Cold Streak (consecutive),2026-12-08T16:15:00.000Z,Serie B,Juve Stabia,Away,Ascoli,4,1/0/1/1
-Real Cold Streak (consecutive),2026-12-09T19:00:00.000Z,Serie B,Arezzo,Home,Cesena,7,0/1/0/0/1/0/1
-Real Cold Streak (consecutive),2026-12-11T19:00:00.000Z,Ligue 2,Stade Lavallois,Home,USL Dunkerque,4,0/1/0/1
+Real Cold Streak (consecutive),2026-12-08T11:30:00.000Z,Serie B,Padova,Away,Benevento,4,1/1/0/1
+Real Cold Streak (consecutive),2026-12-09T19:00:00.000Z,Serie B,Arezzo,Home,Cesena,7,1/0/0/1/0/1/0
+Real Cold Streak (consecutive),2026-12-09T19:00:00.000Z,Serie B,Südtirol,Away,Empoli,4,1/1/0/1
+Real Cold Streak (consecutive),2026-12-11T19:45:00.000Z,Serie A,Udinese,Home,Frosinone,4,1/1/1/0
+Real Cold Streak (consecutive),2026-12-12T16:30:00.000Z,Stoiximan Super League,Asteras Aktor,Away,APO Levadiakos,7,1/0/1/1/0/0/1
 Real Cold Streak (consecutive),2026-12-12T15:00:00.000Z,Stoiximan Super League,Panetolikos,Away,PS Kalamata,7,0/0/0/0/0/1/0
-Real Cold Streak (consecutive),2026-12-12T17:30:00.000Z,Stoiximan Super League,Asteras Aktor,Away,APO Levadiakos,6,1/0/1/1/0/0
-Real Cold Streak (consecutive),2026-12-12T17:00:00.000Z,Serie A,Lecce,Home,Sassuolo,6,0/1/1/1/0/1
+Real Cold Streak (consecutive),2026-12-12T17:00:00.000Z,Serie A,Lecce,Home,Sassuolo,7,0/1/1/1/0/1/1
 Real Cold Streak (consecutive),2026-12-12T14:00:00.000Z,Serie A,Cagliari,Home,Venezia,4,1/1/0/0
-Real Cold Streak (consecutive),2026-12-12T14:00:00.000Z,Serie B,Juve Stabia,Home,Padova,4,1/0/1/1
-Real Cold Streak (consecutive),2026-12-13T14:00:00.000Z,Serie B,Arezzo,Away,Virtus Entella,7,0/1/0/0/1/0/1
-Real Cold Streak (consecutive),2026-12-13T17:00:00.000Z,Stoiximan Super League,NPS Volos,Away,AEK Athens,6,0/0/0/1/0/0
-Real Cold Streak (consecutive),2026-12-13T14:00:00.000Z,Serie A,Torino,Away,Inter,5,1/0/1/0/1
-Real Cold Streak (consecutive),2026-12-13T19:45:00.000Z,Serie A,Napoli,Home,Milan,4,0/1/1/0
-Real Cold Streak (consecutive),2026-12-14T17:00:00.000Z,Stoiximan Super League,OFI Crete,Away,AE Kifisia,4,1/0/0/1
+Real Cold Streak (consecutive),2026-12-12T16:30:00.000Z,Stoiximan Super League,APO Levadiakos,Home,Asteras Aktor,4,1/1/0/1
+Real Cold Streak (consecutive),2026-12-12T14:00:00.000Z,Serie B,Padova,Away,Juve Stabia,4,1/1/0/1
+Real Cold Streak (consecutive),2026-12-13T14:00:00.000Z,Serie B,Arezzo,Away,Virtus Entella,7,1/0/0/1/0/1/0
+Real Cold Streak (consecutive),2026-12-13T17:00:00.000Z,Stoiximan Super League,NPS Volos,Away,AEK Athens,7,0/0/0/1/0/0/0
+Real Cold Streak (consecutive),2026-12-13T19:45:00.000Z,Serie A,Napoli,Home,Milan,5,0/1/1/0/0
+Real Cold Streak (consecutive),2026-12-13T14:00:00.000Z,Serie B,Südtirol,Home,Hellas Verona,4,1/1/0/1
+Real Cold Streak (consecutive),2026-12-13T17:00:00.000Z,Serie A,Parma,Home,Fiorentina,4,1/1/0/0
